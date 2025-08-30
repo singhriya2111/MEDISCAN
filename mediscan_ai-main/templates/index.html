@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediScan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-content">
+        <div class="logo">
+          <a href="#home">
+            <div class="logo-circle">
+              <span>M</span>
+            </div>
+            <span class="logo-text">MediScan</span>
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="desktop-nav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#diseases" class="nav-link">Diseases</a>
+          <a href="#remedies" class="nav-link">Remedies</a>
+          <a href="#medicinal-plants" class="nav-link">Medicinal Plants</a>
+          <a href="#diet-plans" class="nav-link">Diet Plans</a>
+          <a href="#emergencies" class="nav-link">Emergencies</a>
+          <a href="#report" class="nav-link">Report</a>
+          <button class="contact-btn">Contact Us</button>
+        </div>
+
+        <!-- Mobile Navigation Toggle -->
+        <div class="mobile-menu-toggle">
+          <button id="menu-toggle" aria-label="Toggle Menu">
+            <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg id="close-icon" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#diseases" class="mobile-nav-link">Diseases</a>
+        <a href="#remedies" class="mobile-nav-link">Remedies</a>
+        <a href="#medicinal-plants" class="mobile-nav-link">Medicinal Plants</a>
+        <a href="#diet-plans" class="mobile-nav-link">Diet Plans</a>
+        <a href="#emergencies" class="mobile-nav-link">Emergencies</a>
+        <a href="#report" class="mobile-nav-link">Report</a>
+        <button class="contact-btn mobile-contact-btn">Contact Us</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <!-- Hero content -->
+        <div class="hero-text">
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-search">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>AI-Powered Medical Information</span>
+          </div>
+          
+          <h1>Your Health <span>Information</span> Companion</h1>
+          
+          <p>Accurate, accessible medical information to help you make informed decisions about your health and wellness journey.</p>
+        </div>
+        
+        <!-- Hero image -->
+        <div class="hero-image-container">
+          <div class="hero-image-wrapper">
+            <img src="../static/images/mrf.avif" alt="Medical professional with patient" class="hero-image">
+          </div>
+          
+          <!-- Stats -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-number">100+</div>
+              <div class="stat-label">Diseases</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Remedies</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Support</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <h2>About MediScan</h2>
+        <p>MediScan is your reliable source for medical information, helping you better understand 
+          common diseases, their symptoms, and how to prevent or treat them.</p>
+      </div>
+
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="icon-circle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </div>
+          <h3>Our Mission</h3>
+          <p>To provide accessible, accurate, and understandable health information that empowers 
+            individuals to make informed decisions about their wellbeing.</p>
+        </div>
+
+        <div class="about-card">
+          <div class="icon-circle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3>Our Expertise</h3>
+          <p>Our content is reviewed by healthcare professionals to ensure it's accurate, up-to-date, 
+            and based on scientific evidence and medical best practices.</p>
+        </div>
+
+        <div class="about-card">
+          <div class="icon-circle">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3>Our Community</h3>
+          <p>We're committed to serving a diverse global audience by providing health information 
+            that's accessible to everyone, regardless of their background or circumstances.</p>
+        </div>
+      </div>
+
+      <div class="disclaimer-box">
+        <div class="disclaimer-content">
+          <div>
+            <h3>Disclaimer</h3>
+            <p>
+              The information provided on MediScan is for general informational purposes only and 
+              should not be considered as professional medical advice, diagnosis, or treatment. 
+              Always seek the advice of your physician or other qualified health provider with any 
+              questions you may have regarding a medical condition.
+            </p>
+          </div>
+          <div class="quote-box">
+            <p>"The greatest wealth is health. MediScan aims to help you protect and maintain that wealth 
+              through knowledge and awareness."</p>
+            <p class="quote-author">— The MediScan Team</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diseases Section -->
+  <section id="diseases" class="diseases">
+    <div class="container">
+      <div class="section-header">
+        <h2>Common Diseases</h2>
+        <p>Information on common diseases, their symptoms, precautions, and treatments.</p>
+      </div>
+
+      <div class="disease-cards">
+        <!-- Disease cards will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Home Remedies Section -->
+  <section id="remedies" class="remedies">
+    <div class="container">
+      <div class="section-header">
+        <h2>Indian Home Remedies</h2>
+        <p>Traditional remedies passed down through generations for common health issues.</p>
+        
+        <div class="disclaimer-alert">
+          <div class="disclaimer-alert-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="20" height="20">
+              <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="disclaimer-alert-content">
+            <h3>Disclaimer</h3>
+            <div>
+              <p>These home remedies are based on traditional practices and may not have scientific validation. Always consult with a healthcare professional before trying any remedy, especially if you have existing health conditions or are taking medications. Test before use and discontinue if any adverse reactions occur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="remedy-cards">
+        <!-- Remedy cards will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicinal Plants Section -->
+  <section id="medicinal-plants" class="medicinal-plants">
+    <div class="container">
+      <div class="section-header">
+        <h2>Indian Medicinal Plants</h2>
+        <p>Ancient wisdom from nature: plants that have been used in traditional Indian medicine for centuries.</p>
+      </div>
+
+      <div class="plant-cards">
+        <!-- Plant cards will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Diet Plans Section -->
+  <section id="diet-plans" class="diet-plans">
+    <div class="container">
+      <div class="section-header">
+        <h2>Healthy Diet Plans</h2>
+        <p>Balanced nutrition recommendations for various health conditions.</p>
+      </div>
+
+      <div class="diet-types">
+        <button class="diet-type active" data-type="general">General Wellness</button>
+        <button class="diet-type" data-type="diabetes">Diabetes</button>
+        <button class="diet-type" data-type="heart">Heart Health</button>
+        <button class="diet-type" data-type="weight">Weight Management</button>
+      </div>
+
+      <div class="diet-content">
+        <!-- Diet plan content will be generated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Information Section -->
+  <section id="emergencies" class="emergencies">
+    <div class="container">
+      <div class="section-header">
+        <h2>Emergency Information</h2>
+        <p>Quick references for common emergency situations and first aid.</p>
+      </div>
+
+      <div class="emergency-container">
+        <div class="emergency-sidebar">
+          <h3>Emergency Types</h3>
+          <ul class="emergency-list">
+            <!-- Emergency types will be generated by JavaScript -->
+          </ul>
+        </div>
+
+        <div class="emergency-content">
+          <!-- Emergency content will be generated by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Report Section -->
+  <section id="report" class="report">
+    <div class="R_MED">
+    <div class="container">
+        <div class="card">
+            <!-- Title -->
+            <div class="title-section">
+                <h1 class="title">MediScan AI</h1>
+                <p class="subtitle">Smart Medical Report Analyzer</p>
+            </div>
+
+            <!-- File Upload Form -->
+            <form method="POST" enctype="multipart/form-data" class="form">
+                <div class="form-group">
+                    <label for="report">Upload your medical report (.txt)</label>
+                    <input type="file" name="report" accept=".txt" required>
+                </div>
+                <div>
+                    <button type="submit">Analyze Report</button>
+                </div>
+            </form>
+
+            <!-- Final Diagnosis Section -->
+            {% if diagnosis %}
+                <div class="diagnosis-section">
+                    <h3>Final Diagnosis</h3>
+                    <div class="diagnosis-box">
+                        {% for line in diagnosis.split('\n') %}
+                            {% if line.startswith('-') %}
+                                <p class="bullet">• {{ line[1:] }}</p>
+                            {% elif ':' in line %}
+                                <p><span class="key">{{ line.split(':')[0] }}:</span> {{ line.split(':', 1)[1] }}</p>
+                            {% else %}
+                                <p>{{ line }}</p>
+                            {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+            {% endif %}
+
+            <!-- Error Message -->
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+        </div>
+    </div>
+  </div>
+  </div>
+    <div class="container">
+      <div class="section-header">
+        <h2>Health Report</h2>
+        <p>Get a personalized health assessment based on your symptoms.</p>
+      </div>
+
+      <div class="report-container">
+        <form id="symptom-form" class="symptom-form">
+          <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="1" max="120" required>
+          </div>
+
+          <div class="form-group">
+            <label>Gender</label>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="gender" value="male" required>
+                <span>Male</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="female">
+                <span>Female</span>
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="other">
+                <span>Other</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="symptoms">Symptoms</label>
+            <select id="symptoms" name="symptoms" multiple>
+              <option value="fever">Fever</option>
+              <option value="cough">Cough</option>
+              <option value="headache">Headache</option>
+              <option value="fatigue">Fatigue</option>
+              <option value="nausea">Nausea</option>
+              <option value="dizziness">Dizziness</option>
+              <option value="sore throat">Sore Throat</option>
+              <option value="body ache">Body Ache</option>
+              <option value="shortness of breath">Shortness of Breath</option>
+            </select>
+            <small>Hold Ctrl (Cmd on Mac) to select multiple options.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="duration">Duration of Symptoms (days)</label>
+            <input type="number" id="duration" name="duration" min="1" required>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Generate Report</button>
+        </form>
+
+        <div id="report-result" class="report-result hidden">
+          <div class="report-header">
+            <h3>Health Report Analysis</h3>
+            <span id="report-date"></span>
+          </div>
+
+          <div id="report-content" class="report-content">
+            <!-- Report content will be generated by JavaScript -->
+          </div>
+
+          <button id="new-report-btn" class="secondary-btn">New Report</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="logo-circle">
+            <span>M</span>
+          </div>
+          <span class="logo-text">MediScan</span>
+          <p>Your health information companion</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Navigation</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#diseases">Diseases</a>
+            <a href="#remedies">Remedies</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Resources</h3>
+            <a href="#medicinal-plants">Medicinal Plants</a>
+            <a href="#diet-plans">Diet Plans</a>
+            <a href="#emergencies">Emergencies</a>
+            <a href="#report">Health Report</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact</h3>
+            <p>Email: contact@mediscan.com</p>
+            <p>Phone: +91 9148301239</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 MediScan. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

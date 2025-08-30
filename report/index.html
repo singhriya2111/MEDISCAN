@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediScan AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Title -->
+            <div class="title-section">
+                <h1 class="main-title">MediScan AI</h1>
+                <p class="subtitle">Smart Medical Report Analyzer</p>
+            </div>
+
+            <!-- File Upload Form -->
+            <form method="POST" enctype="multipart/form-data" class="form">
+                <div class="form-group">
+                    <label for="report">Upload your medical report (.txt)</label>
+                    <input type="file" name="report" accept=".txt" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit">Analyze Report</button>
+                </div>
+            </form>
+
+            <!-- Final Diagnosis Section -->
+            <!-- This would be rendered server-side -->
+            <!-- Example rendering logic with placeholders -->
+            <div class="diagnosis-section">
+                <h3>Final Diagnosis</h3>
+                <div class="diagnosis-box">
+                    <p><strong>Condition:</strong> Hypertension</p>
+                    <p>• Blood pressure consistently high</p>
+                </div>
+            </div>
+
+            <!-- Error Message -->
+            <p class="error-message">Error: File format not supported.</p>
+        </div>
+    </div>
+</body>
+</html>
